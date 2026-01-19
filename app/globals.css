@@ -5,11 +5,29 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --color-primary: #4A8B6A;
+  --color-background: #FFFFFF;
+  --color-secondary: #7D5BA6;
+  --color-accent: #C9537A;
+  --color-highlight: #B8922E;
+  --color-text: #0F0F0F;
+  --color-text-muted: #3D3D3D;
+  --color-text-light: #666666;
+
+  /* Font families */
+  --font-family-heading: var(--font-heading);
+  --font-family-body: var(--font-body);
+}
+
+/* Apply to all headings by default */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
 }
 
 @media (prefers-color-scheme: dark) {
